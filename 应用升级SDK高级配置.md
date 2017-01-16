@@ -1,5 +1,3 @@
-# Bugly Android 应用升级 SDK 高级配置
-
 
 我们提供**Beta类**作为Bugly的初始化扩展，通过Beta类可以修改升级的检测时机，界面元素以及自定义升级行为，可以参考[BetaSDKDemo](https://github.com/BuglyDevTeam/Bugly-Android-Demo/tree/master/BuglyUpgradeDemo)的相关设置。
 
